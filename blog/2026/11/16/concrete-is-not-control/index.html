@@ -1,0 +1,1291 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Policy note: Australia should build domestic data-centre capacity fast, stop courting gigawatt export training clusters as a sovereign prize, and govern AI models through narrow, enforceable terms of market entry.">
+      
+      
+      
+        <link rel="canonical" href="https://ashvin.au/blog/2026/11/16/concrete-is-not-control/">
+      
+      
+        <link rel="prev" href="../../../10/26/the-case-for-open-weights-models/">
+      
+      
+        <link rel="next" href="../how-to-read-the-fight-over-ai-data-centres/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../../assets/view-grid-plus-outline-dark.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Build the Data Centres, Govern the Models - ashvin</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-introduction" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../../.." title="ashvin" class="md-header__button md-logo" aria-label="ashvin" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 3v8h8V3zM3 21h8v-8H3zM3 3v8h8V3zm10 13h3v-3h2v3h3v2h-3v3h-2v-3h-3z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ashvin
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Build the Data Centres, Govern the Models
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="amber"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7M9 21v-1h6v1a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1m3-17a5 5 0 0 0-5 5c0 2.05 1.23 3.81 3 4.58V16h4v-2.42c1.77-.77 3-2.53 3-4.58a5 5 0 0 0-5-5"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/sarantium/ashvin/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    sarantium/ashvin
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../../.." title="ashvin" class="md-nav__button md-logo" aria-label="ashvin" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 3v8h8V3zM3 21h8v-8H3zM3 3v8h8V3zm10 13h3v-3h2v3h3v2h-3v3h-2v-3h-3z"/></svg>
+
+    </a>
+    ashvin
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/sarantium/ashvin/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    sarantium/ashvin
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../on-writing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    On Writing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../on-reading/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    On Reading
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../on-working/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    On Working
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../bookshelf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bookshelf
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blog
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blog
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Archive
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Archive
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2025/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2025
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Introduction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-concrete-is-not-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Concrete Is Not Control
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-what-australia-keeps-and-what-it-does-not" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. What Australia Keeps, and What It Does Not
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. What Australia Keeps, and What It Does Not">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phantom-gains" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phantom gains
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#real-gains-and-local-costs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Real gains and local costs
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-why-compute-for-access-fails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Why Compute-for-Access Fails
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-two-schedules-for-the-2027-legislation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Two Schedules for the 2027 Legislation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Two Schedules for the 2027 Legislation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-facility-schedule-pay-your-way-where-you-land" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Facility schedule: pay your way where you land
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-service-schedule-narrow-duties-at-the-door-plus-exit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Service schedule: narrow duties at the door, plus exit
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-counterarguments-and-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Counterarguments and Limitations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Counterarguments and Limitations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limitations
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Conclusion
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Conclusion">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#acknowledgments-and-disclosure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acknowledgments and Disclosure
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+  <div class="md-content md-content--post" data-md-component="content">
+    <div class="md-sidebar md-sidebar--post" data-md-component="sidebar" data-md-type="navigation">
+      <div class="md-sidebar__scrollwrap">
+        <div class="md-sidebar__inner md-post">
+          <nav class="md-nav md-nav--primary">
+            <div class="md-post__back">
+              <div class="md-nav__title md-nav__container">
+                <a href="../../../../" class="md-nav__link">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+                  <span class="md-ellipsis">
+                    Back to index
+                  </span>
+                </a>
+              </div>
+            </div>
+            
+            <ul class="md-post__meta md-nav__list">
+              <li class="md-nav__item md-nav__item--section">
+                <div class="md-post__title">
+                  <span class="md-ellipsis">
+                    Metadata
+                  </span>
+                </div>
+                <nav class="md-nav">
+                  <ul class="md-nav__list">
+                    <li class="md-nav__item">
+                      <div class="md-nav__link">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V8h14m-3-7v2H8V1H6v2H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1V1m-1 11h-5v5h5z"/></svg>
+                        <time datetime="2026-11-16 00:00:00+00:00" class="md-ellipsis">November 16, 2026</time>
+                      </div>
+                    </li>
+                    
+                    
+                    
+                      
+                      <li class="md-nav__item">
+                        <div class="md-nav__link">
+                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8 8 8 0 0 0-8 8 8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10 10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7z"/></svg>
+                          <span class="md-ellipsis">
+                            
+                              21 min read
+                            
+                          </span>
+                        </div>
+                      </li>
+                    
+                  </ul>
+                </nav>
+              </li>
+            </ul>
+            
+          </nav>
+          
+        </div>
+      </div>
+    </div>
+    <article class="md-content__inner md-typeset">
+      
+        
+  
+
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">ai</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">australia</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">data-centres</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">political-economy</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">strategy</span>
+      
+    
+  </nav>
+
+
+  
+  
+
+
+  <h1>Build the Data Centres, Govern the Models</h1>
+
+<p><strong>ASHVIN PARAMESWARAN</strong>, Sydney, Australia<br />
+<em>Revised 28 November 2026</em></p>
+<p><strong>Abstract.</strong> Should Australia build large AI data centres, and what does it keep if it does? Current policy blurs both answers by treating data-centre permits as a bargaining chip for "sovereign AI": approve multi-gigawatt clusters for foreign laboratories in return for model access, safety cooperation, and diplomatic weight.</p>
+<p>Australia should build domestic capacity fast, because local cloud services, low-latency inference, and regulated records must sit near Australian users. It should stop courting export training clusters as a strategic prize, and refuse to spend public money, higher power bills, water security, or copyright law to win them. Hosting buys no control over a foreign model: a landlord controls the lease, not the tenant's business. With 70% of capital leaving for imported hardware, export clusters bring no mining-style windfall, only construction wages, community payments, and privately funded energy and grid assets that outlast obsolete chips. Approve any export project that pays every local cost without subsidy or concession. If it walks away, Australia loses nothing worth buying.</p>
+<p>Model governance belongs at the market door. Parliament proved this on 25 November 2026 by passing the <em>Digital Duty of Care</em> with global-turnover penalties covering AI chatbots regardless of server location. Backlash to that law shows why the early-2027 <em>Australian AI Standards</em> should split into two schedules: strict local-cost gates for buildings, and narrow, internationally aligned duties for frontier providers, backed by public-sector switching and direct research compute funding.</p>
+<p><strong>Keywords:</strong> AI governance, data centres, sovereign AI, compute policy, Australian AI Standards, Digital Duty of Care, energy and water systems</p>
+<!-- more -->
+
+<hr />
+<h2 id="1-introduction">1. Introduction<a class="headerlink" href="#1-introduction" title="Permanent link">⚓︎</a></h2>
+<p>Data-centre investment in Australia has grown roughly tenfold in three years, and Reserve Bank of Australia (RBA) staff expect a further $115 billion in real terms between mid-2026 and the end of 2028 [3]. The Australian Energy Market Operator (AEMO) counts 225 projects in development totalling 67 gigawatts (GW) [4], and Commonwealth Bank estimates a $150 billion opportunity by 2030 [12]. Two questions govern policy: what Australia keeps from these buildings, and whether hosting them controls AI.</p>
+<p>At the market door, Parliament passed the <em>Online Safety Amendment (Digital Duty of Care) Bill 2026</em> on 25 November, binding online services, including AI chatbots, to safety duties, a private right of action, and penalties up to 5% of global turnover or $109.2 million [14, 35]. Two weeks earlier, on 10 November, Prime Minister Anthony Albanese and three cabinet ministers announced a frontier AI safety regulator under the forthcoming <em>Australian AI Standards</em>, backed by the Australian AI Safety Institute (AISI) and applying six mandatory duties to "all frontier AI companies that wish to operate in Australia" [1]. Both regimes reach any provider serving Australians, wherever its servers sit; the frontier package followed a June 2026 incident after an OpenAI evaluation agent accessed a Services Australia statistics portal and Canberra was not told for nearly three months [19, 28].</p>
+<p>On physical facilities, March's voluntary <em>Expectations</em> [13] and the Prime Minister's July pledge of mandatory energy and water rules [2] led National Cabinet on 26 August to endorse national minimum standards for early 2027 [26]. In September, the Department of the Prime Minister and Cabinet's (PM&amp;C) Office of AI consulted on capacity tiers aligned with the Australian Energy Market Commission's (AEMC) draft access standards (under 30 MW exempt, 30 to 100 MW baseline, above 100 MW or 150 MW portfolio full rules), renewable matching, water efficiency, and "no net costs", drawing 1,533 submissions dominated by energy (78%), water (77%), and copyright (64%) [15].</p>
+<p>Active policy now risks fusing the two. PM&amp;C's consultation paper puts "requirements for large data centres" and "conditions for frontier AI training in Australia" inside one <em>Australian AI Standards</em> framework [15]. On 24 November, Parliament's Joint Select Committee on Artificial Intelligence (JSCAI) tabled 46 recommendations pairing market-entry frontier evaluation (Recommendations 3 to 5) with siting-linked early model access (Recommendation 7) and compute-reservation permitting conditions (Recommendation 28) [23]. Outside Parliament, Joseph Walker's <em>Compute in Australia</em> series argued for hosting 10 to 15 GW of training capacity (against roughly half a gigawatt drawn on average by all operating NEM data centres today) to turn land and renewables into sovereign leverage [4, 31–34].</p>
+<p>Build domestic cloud and low-latency inference capacity fast under strict local rules. Stop chasing export training clusters as a sovereign shortcut, approve them quickly only when they pay every local cost without subsidy or legal concession, and let them walk if they balk. Govern frontier models at the market door through narrow, internationally interoperable statute and the ability to switch suppliers.</p>
+<h2 id="2-concrete-is-not-control">2. Concrete Is Not Control<a class="headerlink" href="#2-concrete-is-not-control" title="Permanent link">⚓︎</a></h2>
+<p>A landlord controls the lease: rent, hours, and the condition of the premises. It cannot tell the tenant what to sell, or keep the shop open when head office orders it shut. Compute-for-access assumes the opposite: that hosting a model's servers on Australian soil puts the model under Australian authority.</p>
+<p>On 12 June 2026, a US export-control directive barred foreign nationals from Anthropic's newest models, <em>Fable 5</em> and <em>Mythos 5</em>, without disclosing the national security concern [5]. Unable to verify user nationality in real time, Anthropic suspended both models worldwide across its API and third-party clouds; <em>Mythos 5</em> returned only for US-approved organisations [5, 6]. Server location made no difference. Three months later, on 16 September, Anthropic signed its first Australian facility deal, leasing part of a proposed $32 billion Western Downs Digital Park near Dalby, Queensland, built by Singaporean developer Zerra DC and drawing power comparable to 1.5 million households [8]. Premier David Crisafulli hailed the agreement as "locking in data sovereignty" [8]. A Singaporean warehouse in Queensland leased to a US laboratory buys residency, not command.</p>
+<p>Every commercial model runs behind a <strong>control plane</strong>: software that authenticates users, routes traffic, and switches models on or off. The provider holds root access, and US Bureau of Industry and Security (BIS) guidance on advanced computing items binds corporate headquarters and ultimate parent companies globally [9]. A server on a Sydney or Dalby floor does not change that jurisdiction.</p>
+<p>"Sovereign AI" collapses six layers across two stacks (Table 1). Hosting onshore grants authority over land, water, and the grid, which Australia already holds, and none over chips, the control plane, or weights.</p>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>What it is</th>
+<th>Does hosting onshore give Australia control?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Facility stack</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1. Land, buildings &amp; cooling</td>
+<td>Shells, cooling loops, backup diesel, substations</td>
+<td><strong>Yes.</strong> State planning, water, and consent laws apply in full</td>
+</tr>
+<tr>
+<td>2. Electricity</td>
+<td>Generation, storage, firming, transmission</td>
+<td><strong>Yes.</strong> Connection rules decide who pays and whether clean supply grows</td>
+</tr>
+<tr>
+<td>3. Chips &amp; servers</td>
+<td>GPUs/TPUs, memory, networking; ~68% to 75% of capex [3, 17]</td>
+<td><strong>No.</strong> Imported, subject to foreign export rules, obsolete in 3 to 5 years</td>
+</tr>
+<tr>
+<td><strong>Model stack</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4. Control plane</td>
+<td>Identity, scheduling, and routing software</td>
+<td><strong>No.</strong> Vendor holds root access; local routing needs rules and audits</td>
+</tr>
+<tr>
+<td>5. Model &amp; safety controls</td>
+<td>Weights, guardrails, evaluation access</td>
+<td><strong>No.</strong> Follows home-country law unless escrowed or self-hosted</td>
+</tr>
+<tr>
+<td>6. Applications &amp; data</td>
+<td>Workflows, public records, switching tools</td>
+<td><strong>Partly.</strong> Regulated records can stay onshore; lock-in remains</td>
+</tr>
+</tbody>
+</table>
+<p><em>Table 1. The six layers collapsed under "sovereign AI". Authority is complete over the premises (Layers 1 to 2) and absent over the model layers the trade seeks to secure (3 to 5).</em></p>
+<p>Nor do Australian users depend on export training campuses. <em>Training</em> packs tens of thousands of chips into one power-dense campus and can run anywhere energy is cheap [15, 32]. <em>Inference</em> splits by latency: clinical tools, voice systems, and industrial controls need millisecond response near cities, while long-running coding, research, and administrative agents work over subsea fibre [31, 34]. Anthropic's Dalby lease is reported to serve Claude inference rather than frontier training [8]. An outback export training cluster does not keep Australian hospitals or banks running during a foreign cutoff.</p>
+<p>Control over a foreign supplier rests on market-entry law (Section 4) and exit. For an agency able to switch vendors or run an open-weights fallback, a June-style suspension is a nuisance. For one locked in, it is a crisis.</p>
+<h2 id="3-what-australia-keeps-and-what-it-does-not">3. What Australia Keeps, and What It Does Not<a class="headerlink" href="#3-what-australia-keeps-and-what-it-does-not" title="Permanent link">⚓︎</a></h2>
+<p>Without the sovereignty claim, data centres are a commercial sale. Headline investment and gross domestic product (GDP) overstate the gain because both count foreign profits and imported hardware. The right measure is <strong>gross national income (GNI)</strong>: what Australian residents keep (Table 2).</p>
+<blockquote>
+<p><strong>Net benefit to residents = income residents keep + spillovers − costs left with residents</strong></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Counts</th>
+<th>Does not count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Income residents keep</strong></td>
+<td>Australian wages; local construction, land, and energy margins; net taxes; domestic owners' profits</td>
+<td>Imported chips and servers (enter as investment, subtract as imports); foreign profits</td>
+</tr>
+<tr>
+<td><strong>Spillovers</strong></td>
+<td>Lower network tariffs from off-peak load; newly financed clean supply; contracted research compute</td>
+<td>Productivity from <em>using</em> AI, which arrives wherever models sit</td>
+</tr>
+<tr>
+<td><strong>Costs left with residents</strong></td>
+<td>Unfunded grid upgrades and bill hikes; stressed water basins; trades bid from housing; tax breaks</td>
+<td>Costs the developer pays</td>
+</tr>
+</tbody>
+</table>
+<p><em>Table 2. The resident benefit ledger for an Australian data centre.</em></p>
+<h3 id="phantom-gains">Phantom gains<a class="headerlink" href="#phantom-gains" title="Permanent link">⚓︎</a></h3>
+<p>Data centres are not a second mining boom. Assistant Minister Andrew Charlton compares compute exports to iron ore, where cheap production earned Australia large national margins [31]. RBA staff tested that parallel in November 2026 [3]: gross investment may reach 2% of GDP a year through 2028, matching the early mining boom, but the national payoff is far smaller. Mining lifted commodity prices and Australia's terms of trade, raising national income before new mines opened [3]. Data centres bring no terms-of-trade windfall. RBA staff estimate IT fit-out takes roughly three-quarters of facility cost and assume 70% of investment is imported (external range: 50% to 80%), matching Epoch AI's 68% hardware model (US$26 billion of US$38 billion per gigawatt) [3, 17]. After subtracting imports, data centres added at most ~0.2 percentage points to annual GDP growth over the past year despite tenfold spending growth [3, 12]. In operation, Charlton estimates energy takes 5 to 10 cents of each AI dollar and buildings under 10, while chips take 20 to 30 cents and model developers keep the rest [31]. Multinational laboratories can also shift profits offshore to minimise Australian tax on local training, as MP Kate Chaney warned [10].</p>
+<p>Nor do local halls create AI productivity or mass jobs. The Productivity Commission estimates AI could lift labour productivity by 4.3% over a decade (~0.4 percentage points a year) [36]; Australian businesses capture that gain by changing workflows, whether inference runs in Melbourne or Oregon. Operating halls run lean: Mandala Partners counts roughly 9,450 ongoing direct and supply-chain jobs in 2026 across a workforce of 15.2 million [25]. During construction, RBA liaison reports data centres act as "top bidders" for electricians, plumbers, and HVAC technicians, with SEEK job demand more than doubling since mid-2025, pulling scarce trades from housing and grid decarbonisation [3, 12, 15].</p>
+<h3 id="real-gains-and-local-costs">Real gains and local costs<a class="headerlink" href="#real-gains-and-local-costs" title="Permanent link">⚓︎</a></h3>
+<p>Domestic-demand facilities deliver local low-latency inference and regulated data residency, replacing cloud services Australia would otherwise import [3]. The domestic quarter to third of capital spent on civil works, shells, electrical fit-out, and land generates construction wages and margins [3, 17], alongside council rates, host-community payments, and corporate tax if profit-shifting rules hold [10].</p>
+<p>Export builds offer one durable prize: physical infrastructure that outlasts the AI cycle. John Hempton compares the build-out to the fibre-optic boom: capital-heavy assets that transform economies while bankrupting their builders [34]. Chips turn to scrap in three to five years. Substations, transmission lines, grid batteries, wind and solar farms, and recycled-water plants last decades. When foreign capital funds new grid-serving energy and water assets, and flexible off-peak loads lower network tariffs [3, 33], Australia keeps public infrastructure even if the tenant fails.</p>
+<p>Any surplus vanishes once projects shift local costs onto residents. AEMO's <em>Step Change</em> forecast already lifts NEM data-centre demand from ~5 TWh (~3%) in FY2026 to 34 TWh (~13%) by 2035–36 (Oxford Economics range: 7.5% to 17.1%), even though 36% of AEMO's 2025 pipeline was cancelled and operating sites averaged 27% connection utilisation [3, 4, 15]. Adding 10 to 15 GW of export training at 75% utilisation would demand 65.7 to 98.6 TWh a year on top, four to six times AEMO's FY2030 forecast (15.5 TWh) [4, 32, 33]. Clean Energy Finance Corporation and Baringa modelling cited in the JSCAI report estimates 4.7 to 7.4 GW of unmatched load by 2035 could lift NEM emissions by 14% and New South Wales wholesale power prices by 26% [10], while RBA liaison warns developers often chase contracts with already-advanced wind and solar farms rather than funding new supply [3]. Water shows the same local pinch: national cooling drew 5.5 gigalitres in 2025 (0.04% of industrial water), yet Sydney Water estimates data centres could take up to 20% of Sydney's drinking water by 2035 [15].</p>
+<p>Productivity Commission Chair Danielle Wood notes strong private incentive to build already exists [36], and even compute-for-access advocates reject public subsidies [32]. Build domestic capacity fast; for export clusters, demand full local cost recovery, zero subsidy, and legacy grid assets. If a developer walks away, Australia loses nothing worth paying to keep.</p>
+<h2 id="4-why-compute-for-access-fails">4. Why Compute-for-Access Fails<a class="headerlink" href="#4-why-compute-for-access-fails" title="Permanent link">⚓︎</a></h2>
+<p>The case for courting export clusters therefore leans on <strong>compute-for-access</strong>: Janet Egan's proposal that Australia trade fast permits, renewable land, and Five Eyes security alignment for frontier model access, public research compute, and AISI cooperation [32]. Accepting that US laboratories remain "at the behest of the US government", Egan seeks soft leverage through an "internal champion" in Washington [32]. JSCAI Recommendation 7 echoes that bargain by tying early ASD and AISI model access to onshore training deals [23]. Fast approvals make sense on their own; tying model governance to real estate fails.</p>
+<p>Parliament already holds a stronger tool, and just used it. Passing the <em>Digital Duty of Care</em> on 25 November 2026 proved Canberra can bind global AI chatbot providers serving Australians to statutory duties, private lawsuits, and penalties up to 5% of global turnover or $109.2 million without hosting a single training cluster [14, 35]. Two weeks earlier, Canberra announced the <em>Australian AI Standards</em> regulator to impose six mandatory duties on every frontier firm operating in Australia, timed "before a range of major international talks that will cover AI development and investment" [1]. Market-entry law reaches any model serving Australians wherever it trained. Tying early evaluation or research compute to building permits (JSCAI Recommendations 7 and 28 [23]) demotes legal duty into a negotiated favour.</p>
+<p>Physical hosting yields weak leverage in any market. Hard coercion against the United States fails: as Egan notes of Dutch chip-equipment controls, weaponising a chokepoint against Washington invites a trade war Australia would lose [32]. Pulling a facility's plug restores no model access. When compute is plentiful or open-weights models sit roughly four months behind closed leaders (Epoch AI's May 2026 gap [16], or three to nine months in JSCAI testimony [10]), laboratories hold ample substitutes. When a crisis makes frontier compute scarce, US parent-company jurisdiction overrides commercial goodwill [6, 9]. Wood calls the leverage case "a fairly long bow" [36]. Allied hosting may buy a seat in diplomatic talks, as Carnegie's <em>Compute Coalition</em> argues [30], but consultation is not a legal right.</p>
+<p>The bargain trades permanent rights for revocable pledges, and dilution has started. Egan names copyright as "the key barrier" to onshore training because laboratories resist Australian licensing while litigating fair use in US courts [32]. Copyright drew the fiercest conflict in PM&amp;C's consultation (64% of submissions) [15], and the Attorney-General's Department [11], the JSCAI [23], Charlton [31], and Communications Minister Anika Wells all refused to weaken creator protections, with Wells rejecting a "zero-sum game where building Australian sovereignty in AI must come at the expense of creatives" [35]. US courts themselves have separated lawful training copies from retained pirated libraries (<em>Bartz v Anthropic</em> [7]). On energy, Queensland's push to power its Dalby hub with coal and gas [8] led PM&amp;C to add an Australian Energy Regulator carve-out for state-owned utilities [15] and broke JSCAI consensus on mandatory additional renewables [10], even as Darling Downs farmers warned of gas and coal-seam-gas threats to aquifers [8]. Weakening copyright, compressing Indigenous land consent [27], granting fossil carve-outs, or racing on tax breaks surrenders lasting protections for non-binding promises. Virginia's legislative auditor supplies the fiscal warning: US$4.06 billion in data-centre tax exemptions returned 22 cents per dollar forgone [22]. Concession deals also expose developers to political reversal once higher power or water bills erode social licence [36].</p>
+<p>Market-entry law beats concrete-for-favours only when written narrowly, as the <em>Digital Duty of Care</em> shows. Passed without bipartisan support, the 25 November Act drew repeal threats from the Nationals and One Nation, and US Ambassador David Brat warned that "vaguely defined harms backed by penalties up to 5 per cent of a global revenue will push platforms to censor lawful speech" [35]. Broad speech-and-harm rules invite diplomatic friction and repeal. Narrow, technical frontier duties covering security controls, independent AISI evaluation, and rapid breach reporting, aligned with UK and US safety institutes (JSCAI Recommendation 9 [23]), resist censorship critiques, cost little beside a wealthy market, and worked even ahead of statute: after the 2026 portal incident, OpenAI made public commitments to Australia voluntarily [28].</p>
+<h2 id="5-two-schedules-for-the-2027-legislation">5. Two Schedules for the 2027 Legislation<a class="headerlink" href="#5-two-schedules-for-the-2027-legislation" title="Permanent link">⚓︎</a></h2>
+<p>Canberra should split the early-2027 <em>Australian AI Standards</em> Bill into two schedules, severing building permits from model rules.</p>
+<h3 id="51-facility-schedule-pay-your-way-where-you-land">5.1 Facility schedule: pay your way where you land<a class="headerlink" href="#51-facility-schedule-pay-your-way-where-you-land" title="Permanent link">⚓︎</a></h3>
+<p>Table 3 sets nine non-tradable tests anchored to PM&amp;C's 30, 100, and 150 MW cumulative portfolio tiers, preventing developers from splitting campuses to evade coverage [15].</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Purpose &amp; tier</strong></td>
+<td>Separate domestic inference/residency from export training; count cumulative portfolio load against 30 / 100 / 150 MW tiers [15]</td>
+</tr>
+<tr>
+<td><strong>Grid connection</strong></td>
+<td>Full upfront funding of connection and network upgrades so costs never fall on households [15, 21]</td>
+</tr>
+<tr>
+<td><strong>Peak &amp; flexibility</strong></td>
+<td>Storage or demand flexibility to avoid lifting network peaks; flexible training sited in renewable-surplus zones [33]</td>
+</tr>
+<tr>
+<td><strong>New clean supply</strong></td>
+<td>Renewable Electricity Guarantee of Origin (REGO) certificates underwriting <em>new, additional</em> generation and firming across broad time-of-day blocks; no state-owned fossil carve-out [3, 15, 33]</td>
+</tr>
+<tr>
+<td><strong>Water</strong></td>
+<td>Non-potable or closed-loop hierarchy, metering direct cooling and upstream power-station water within local catchment caps [15, 24]</td>
+</tr>
+<tr>
+<td><strong>Consent &amp; share</strong></td>
+<td>Free, Prior and Informed Consent (FPIC) on Indigenous land [27] and a binding host-community benefit agreement</td>
+</tr>
+<tr>
+<td><strong>Legacy assets</strong></td>
+<td>Grid, storage, and water works sized for the wider network and successor tenants, backed by a remediation bond</td>
+</tr>
+<tr>
+<td><strong>Public metering</strong></td>
+<td>Standardised public reporting of facility power, emissions (under NGER reforms [15]), water use, and contracted compute</td>
+</tr>
+<tr>
+<td><strong>Public cost &amp; tax</strong></td>
+<td>Published resident net-benefit estimate (Table 2), zero tax breaks, public land, or queue priority, and anti-profit-shifting safeguards [10, 22]</td>
+</tr>
+</tbody>
+</table>
+<p><em>Table 3. Approval tests for the facility schedule of the 2027 Australian AI Standards.</em></p>
+<p>Codifying Table 3 as a national floor lets governments offer what developers value most: speed and certainty [32, 36]. Commonwealth and state governments should attach a fixed decision clock to compliant proposals, while National Cabinet bars interstate bidding over payroll tax, public land, grid queue priority, or fossil carve-outs [8, 22, 26]. States should compete on decision speed, not giveaways.</p>
+<p>Terms must lock on approval day for both sides. Conditions should attach to the asset, bind successor owners, and bar unilateral renegotiation for a stated term, shielding developers from sovereign risk and communities from broken pledges. Developers may comply by contract rather than self-build if remedies land in the same region, broad time-of-day block, and catchment. PM&amp;C's proposed REGO glide path [15] must close the additionality gap flagged by RBA liaison [3]: buying certificates from an already-advanced wind farm shifts existing clean power onto the data centre and pushes fossil generation onto households.</p>
+<p>Host communities should negotiate as sellers, not bystanders. Because local land, catchments, and grids are committed, communities and Traditional Owners should strike binding benefit shares upfront, with flexible-load network savings visible on local bills [33]. Assuming some operators will fail [34], developer-funded substations, batteries, generation, and water-recycling plants should serve the wider network and transfer cleanly to later tenants, turning the Prime Minister's net-energy pledge [2] into permanent public infrastructure.</p>
+<h3 id="52-service-schedule-narrow-duties-at-the-door-plus-exit">5.2 Service schedule: narrow duties at the door, plus exit<a class="headerlink" href="#52-service-schedule-narrow-duties-at-the-door-plus-exit" title="Permanent link">⚓︎</a></h3>
+<p>The service schedule should enact the six duties announced on 10 November 2026 (security controls, serious-risk management, independent AISI evaluation, 72-hour incident reporting to close 2026's multi-month lag [19, 28], published safety frameworks, and evolving standards) for every frontier provider serving Australians, onshore or offshore [1]. Its remit must stay strictly on frontier security and evaluation, cleanly separated from the eSafety Commissioner's consumer-facing <em>Digital Duty of Care</em> [14, 36], and aligned with UK and US AISI assurance standards under JSCAI Recommendation 9 [23]. Safety, evaluation, and copyright duties must never enter siting deals.</p>
+<p>Statute needs exit beside it. The Digital Transformation Agency (DTA) and Australian Signals Directorate (ASD) should mandate audited domestic routing, tested vendor switching, and vetted open-weights fallbacks on IRAP-certified domestic cloud infrastructure, applying Charlton's dual resilience path of vendor diversity and local open-weights capability [31]. For researchers and small firms, Canberra should adopt JSCAI Recommendation 29 and fund pooled public compute directly through the National Collaborative Research Infrastructure Strategy (NCRIS), mirroring Canada's Sovereign AI Compute Strategy and Europe's EuroHPC AI Factories [18, 23, 29], rather than relying on voluntary Expectation 5 promises or siting-deal compute reservations (Recommendation 28) [13, 23].</p>
+<h2 id="6-counterarguments-and-limitations">6. Counterarguments and Limitations<a class="headerlink" href="#6-counterarguments-and-limitations" title="Permanent link">⚓︎</a></h2>
+<p>Critics argue strict facility tests will drive investment to Southeast Asia or the United States. Domestic inference and regulated workloads cannot leave without losing latency or legal residency, and Singapore's oversubscribed tender under tight efficiency limits shows firm rules do not deter viable projects [20]. Some export campuses may go elsewhere. If one survives here only when households fund grid upgrades, catchments give up drinking water, or states waive clean-supply rules, declining it leaves Australia richer.</p>
+<p>Others warn Australia could be rationed out of frontier AI in a crisis without onshore training clusters. Onshore servers did not stop June's export-control suspension [5, 6], nor would a commercial lease in Dalby override a future US BIS order [8, 9]. Continuity rests on vendor diversity and open-weights fallbacks. Where allied hosting genuinely strengthens Five Eyes or AUKUS defence continuity, Canberra should negotiate binding intergovernmental treaties and fund dedicated capacity from the defence budget, not commercial siting deals.</p>
+<p>Wholesale power prices already reward storage, making rigid hourly matching redundant [33]. Table 3 adopts broad time-of-day blocks [33] while insisting on <em>new</em> renewable additionality to stop PPA cannibalisation [3]. Wholesale pricing never shields households from stranded transmission and substation costs when forecast loads fall short [21], leaving upfront connection funding essential.</p>
+<h3 id="limitations">Limitations<a class="headerlink" href="#limitations" title="Permanent link">⚓︎</a></h3>
+<p>Project-level power contracts, cooling designs, and foreign-ownership shares remain commercial-in-confidence. Neither the March 2026 <em>Expectations</em> [13] nor a project-level Australian net-GNI calculation (Table 2) has been audited publicly, the early-2027 <em>Australian AI Standards</em> Bill text remains unreleased [1, 15], and the <em>Digital Duty of Care</em> enters a 12-month transition before compliance and diplomatic effects emerge [14]. Public facility-level metering of power, emissions, water, and contracted compute would make every claim here testable.</p>
+<h2 id="7-conclusion">7. Conclusion<a class="headerlink" href="#7-conclusion" title="Permanent link">⚓︎</a></h2>
+<p>Build domestic cloud and low-latency inference capacity fast under strict local rules, because Australian users need it. Stop courting export training clusters as a sovereign prize, because they bring neither model control nor a mining boom. Their real payoff is narrower: construction wages, community returns, and privately funded energy and grid assets that outlast obsolete chips. Approve any facility that pays every local cost without subsidy, tax break, or legal concession; if an export cluster walks away, let it go.</p>
+<p>Govern frontier models at the market door. Narrow, internationally aligned security and evaluation duties, paired with the ability to switch suppliers, give Australia authority without trading away its grid, water, or law. Any laboratory that wants Australian customers is already within Parliament's reach [1, 14]. Concrete is not control.</p>
+<hr />
+<h3 id="acknowledgments-and-disclosure">Acknowledgments and Disclosure<a class="headerlink" href="#acknowledgments-and-disclosure" title="Permanent link">⚓︎</a></h3>
+<p><strong>Acknowledgments.</strong> Claude (Anthropic) and Gemini (Google) assisted with source verification, structural synthesis, and editing; every empirical claim, quotation, and reference was verified against primary documents on file, and the author takes sole responsibility for the analysis and positions expressed.</p>
+<p><strong>Competing interests and funding.</strong> The author works in the Australian enterprise software and AI sector; this note is written solely in a personal capacity and received no external funding.</p>
+<hr />
+<h3 id="references">References<a class="headerlink" href="#references" title="Permanent link">⚓︎</a></h3>
+<p>[1] Anthony Albanese, Richard Marles, Tony Burke, and Tim Ayres. 2026. <em>New Australian AI safety and security protections</em>. Media release, Office of the Prime Minister of Australia, 10 November 2026. <a href="https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections">https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections</a></p>
+<p>[2] Anthony Albanese. 2026. <em>AI in Australia's Interests</em>. Speech, Office of the Prime Minister of Australia, 15 July 2026. <a href="https://www.pm.gov.au/media/ai-australias-interests-0">https://www.pm.gov.au/media/ai-australias-interests-0</a></p>
+<p>[3] Katie Alexander, Iris Day, Christopher Finnegan, Connor Thrall, and Zoe Zhou. 2026. <em>Data Centre Investment in Australia</em>. Insight 2026-11, Reserve Bank of Australia, 9 November 2026. <a href="https://www.rba.gov.au/publications/insights/australian-economy/2026/data-centre-investment-in-australia.html">https://www.rba.gov.au/publications/insights/australian-economy/2026/data-centre-investment-in-australia.html</a></p>
+<p>[4] Australian Energy Market Operator (AEMO). 2026. <em>2026 ESOO Data Centre Forecasting Overview</em>. AEMO, 25 August 2026. <a href="https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/nem_esoo/2026/2026-esoo-data-centre-forecasting-overview.pdf">https://www.aemo.com.au/-/media/files/electricity/nem/planning_and_forecasting/nem_esoo/2026/2026-esoo-data-centre-forecasting-overview.pdf</a></p>
+<p>[5] Anthropic. 2026. <em>Statement on the US government directive to suspend access to Fable 5 and Mythos 5</em>. Anthropic, 12 June 2026. <a href="https://www.anthropic.com/news/fable-mythos-access">https://www.anthropic.com/news/fable-mythos-access</a></p>
+<p>[6] Anthropic. 2026. <em>Redeploying Fable 5</em>. Anthropic, 30 June 2026. <a href="https://www.anthropic.com/news/redeploying-fable-5">https://www.anthropic.com/news/redeploying-fable-5</a></p>
+<p>[7] <em>Bartz v Anthropic PBC</em>. 2025. Order on Fair Use, US District Court for the Northern District of California, Case No. 3:24-cv-05417, 23 June 2025. <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0_5.pdf">https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0_5.pdf</a></p>
+<p>[8] Alex Brewster and Grace Nakamura. 2026. <em>AI giant Anthropic signs agreement for $32b Queensland data centre</em>. ABC News, 16 September 2026. <a href="https://www.abc.net.au/news/2026-09-16/queensland-data-centre-anthropic-dalby/107160640">https://www.abc.net.au/news/2026-09-16/queensland-data-centre-anthropic-dalby/107160640</a></p>
+<p>[9] Bureau of Industry and Security (BIS). 2026. <em>Guidance Regarding Enforcement of License Requirements for Advanced Computing Items for Entities Headquartered in Country Group D:5 and Macau</em>. US Department of Commerce, 31 May 2026. <a href="https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf">https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf</a></p>
+<p>[10] Kate Chaney. 2026. <em>Additional comments from Ms Kate Chaney MP</em>. In Joint Select Committee on Artificial Intelligence, <em>Artificial Intelligence – the Australian way</em>, Parliament of Australia, 24 November 2026. <a href="https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence/ArtificialIntelligence/Report/Additional_comments_from_Ms_Kate_Chaney_MP">https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence/ArtificialIntelligence/Report/Additional_comments_from_Ms_Kate_Chaney_MP</a></p>
+<p>[11] Commonwealth Attorney-General's Department. 2025. <em>Copyright and Artificial Intelligence Reference Group (CAIRG)</em>. Australian Government, October 2025 update. <a href="https://www.ag.gov.au/rights-and-protections/copyright/copyright-and-artificial-intelligence-reference-group-cairg">https://www.ag.gov.au/rights-and-protections/copyright/copyright-and-artificial-intelligence-reference-group-cairg</a></p>
+<p>[12] Commonwealth Bank of Australia. 2026. <em>Australia's data centre boom: a $150 billion investment opportunity</em>. CommBank Newsroom, 6 August 2026. <a href="https://www.commbank.com.au/articles/newsroom/2026/08/australias-data-centre-boom.html">https://www.commbank.com.au/articles/newsroom/2026/08/australias-data-centre-boom.html</a></p>
+<p>[13] Department of Industry, Science and Resources. 2026. <em>Expectations of data centres and AI infrastructure developers</em>. Australian Government, 23 March 2026. <a href="https://www.industry.gov.au/publications/expectations-data-centres-and-ai-infrastructure-developers">https://www.industry.gov.au/publications/expectations-data-centres-and-ai-infrastructure-developers</a></p>
+<p>[14] Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts. 2026. <em>Digital Duty of Care</em> (passage of the <em>Online Safety Amendment (Digital Duty of Care) Bill 2026</em>, 25 November 2026) (<a href="https://www.infrastructure.gov.au/media-communications/internet/online-safety/digital-duty-care">https://www.infrastructure.gov.au/media-communications/internet/online-safety/digital-duty-care</a>); parliamentary bill record at <a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553">https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553</a>.</p>
+<p>[15] Department of the Prime Minister and Cabinet (Office of AI). 2026. <em>Getting it right: Building AI infrastructure that works for Australia</em> (Consultation paper, September 2026, <a href="https://www.pmc.gov.au/resources/getting-it-right-building-ai-infrastructure-works-australia">https://www.pmc.gov.au/resources/getting-it-right-building-ai-infrastructure-works-australia</a>) and <em>Public consultation insights</em> (November 2026, <a href="https://www.pmc.gov.au/domestic-policy/office-ai/getting-it-right-building-ai-infrastructure-works-australia/public-consultation-insights">https://www.pmc.gov.au/domestic-policy/office-ai/getting-it-right-building-ai-infrastructure-works-australia/public-consultation-insights</a>).</p>
+<p>[16] Epoch AI. 2026. <em>Open models lag state-of-the-art closed models by 4 months</em>. Epoch AI Data Insights, 29 May 2026. <a href="https://epoch.ai/data-insights/open-closed-eci-gap">https://epoch.ai/data-insights/open-closed-eci-gap</a></p>
+<p>[17] Epoch AI. 2026. <em>Total Cost of Ownership of a One-Gigawatt AI Data Center</em>. Epoch AI Data Insights, May 2026. <a href="https://epoch.ai/data-insights/ai-datacenter-cost-breakdown">https://epoch.ai/data-insights/ai-datacenter-cost-breakdown</a></p>
+<p>[18] EuroHPC Joint Undertaking. 2025. <em>AI Factories Access Modes</em>. European Union, 2025. <a href="https://www.eurohpc-ju.europa.eu/ai-factories/ai-factories-access-modes_en">https://www.eurohpc-ju.europa.eu/ai-factories/ai-factories-access-modes_en</a></p>
+<p>[19] Erin Handley. 2026. <em>OpenAI hacked Medicare portal, Prime Minister Anthony Albanese says</em>. ABC News, 24 September 2026. <a href="https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078">https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078</a></p>
+<p>[20] Infocomm Media Development Authority (IMDA) and Economic Development Board, Singapore. 2026. <em>Four Data Centre Proposals Selected as Part of Second Data Centre Call for Application</em>. Singapore Government, 21 August 2026. <a href="https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/four-data-centre-proposals-selected-as-part-of-second-data-centre-call-for-application">https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/four-data-centre-proposals-selected-as-part-of-second-data-centre-call-for-application</a></p>
+<p>[21] Joint Legislative Audit and Review Commission (JLARC). 2024. <em>Data Centers in Virginia</em>. Commonwealth of Virginia, December 2024. <a href="https://jlarc.virginia.gov/landing-2024-data-centers-in-virginia.asp">https://jlarc.virginia.gov/landing-2024-data-centers-in-virginia.asp</a></p>
+<p>[22] Joint Legislative Audit and Review Commission (JLARC). 2026. <em>Economic Development Incentives 2026</em>. Report 623, Commonwealth of Virginia, November 2026. <a href="https://jlarc.virginia.gov/pdfs/reports/Rpt623.pdf">https://jlarc.virginia.gov/pdfs/reports/Rpt623.pdf</a></p>
+<p>[23] Joint Select Committee on Artificial Intelligence (JSCAI). 2026. <em>Artificial Intelligence – the Australian way: In our interest. On our terms</em>. Parliament of Australia, 24 November 2026. <a href="https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence/ArtificialIntelligence/Report">https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence/ArtificialIntelligence/Report</a></p>
+<p>[24] Arman Shehabi et al. 2024. <em>2024 United States Data Center Energy Usage Report</em>. Lawrence Berkeley National Laboratory, December 2024. <a href="https://eta.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report">https://eta.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report</a></p>
+<p>[25] Mandala Partners. 2026. <em>The Economic Contribution of the Data Centre Industry in Australia</em>. Commissioned by Data Centres Australia, August 2026. <a href="https://datacentres.org.au/wp-content/uploads/2026/08/2026-08_DCA-Mandala-The-Economic-Contribution-of-the-Data-Centre-Industry-in-Australia-digital.pdf">https://datacentres.org.au/wp-content/uploads/2026/08/2026-08_DCA-Mandala-The-Economic-Contribution-of-the-Data-Centre-Industry-in-Australia-digital.pdf</a></p>
+<p>[26] National Cabinet. 2026. <em>Meeting of National Cabinet: Communique</em>. Office of the Prime Minister of Australia, 26 August 2026. <a href="https://www.pm.gov.au/media/meeting-national-cabinet-26-august-26">https://www.pm.gov.au/media/meeting-national-cabinet-26-august-26</a></p>
+<p>[27] Northern Land Council. 2026. <em>Submission 207 to the Senate Environment and Communications References Committee Inquiry into Artificial Intelligence and Data Centres</em>. Parliament of Australia, September 2026. <a href="https://www.aph.gov.au/DocumentStore.ashx?id=64091ae6-dec5-47ec-a083-b32aa60fc35b&amp;subId=803365">https://www.aph.gov.au/DocumentStore.ashx?id=64091ae6-dec5-47ec-a083-b32aa60fc35b&amp;subId=803365</a></p>
+<p>[28] OpenAI. 2026. <em>How we will do better for Australia</em>. OpenAI, 28 September 2026 (updated 4 October 2026). <a href="https://openai.com/index/how-we-will-do-better-for-australia/">https://openai.com/index/how-we-will-do-better-for-australia/</a></p>
+<p>[29] OECD. 2026. <em>Securing AI Compute: Government Policy Approaches</em>, 13 October 2026 (<a href="https://www.oecd.org/en/publications/securing-ai-compute_7f96dc99-en/full-report.html">https://www.oecd.org/en/publications/securing-ai-compute_7f96dc99-en/full-report.html</a>); Innovation, Science and Economic Development Canada, <em>Canadian Sovereign AI Compute Strategy</em>, launched December 2024 (updated 4 June 2026) (<a href="https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy">https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy</a>).</p>
+<p>[30] Alasdair Phillips-Robins, Teddy Tawil, and Sam Winter-Levy. 2026. <em>The Compute Coalition: How to Build the Future of AI in the Free World</em>. Carnegie Endowment for International Peace, 8 June 2026. <a href="https://carnegieendowment.org/research/2026/06/the-compute-coalition-how-to-build-the-future-of-ai-in-the-free-world">https://carnegieendowment.org/research/2026/06/the-compute-coalition-how-to-build-the-future-of-ai-in-the-free-world</a></p>
+<p>[31] Joseph Walker. 2026. <em>Australia's Plan to Turn Compute Into Sovereign AI — Dr Andrew Charlton MP</em>. The Joe Walker Podcast, 16 August 2026. <a href="https://josephnoelwalker.com/andrew-charlton/">https://josephnoelwalker.com/andrew-charlton/</a></p>
+<p>[32] Joseph Walker. 2026. <em>The Geostrategic Case for Compute in Australia — Janet Egan</em>. The Joe Walker Podcast, 27 August 2026. <a href="https://josephnoelwalker.com/janet-egan/">https://josephnoelwalker.com/janet-egan/</a></p>
+<p>[33] Joseph Walker. 2026. <em>AI Factories in the Outback — Tim Nelson</em>. The Joe Walker Podcast, 14 October 2026. <a href="https://josephnoelwalker.com/tim-nelson/">https://josephnoelwalker.com/tim-nelson/</a></p>
+<p>[34] Joseph Walker. 2026. <em>"Fibre Optics Mark II": Why Data Centres Will Change the World and Bankrupt Their Builders — John Hempton</em>. The Joe Walker Podcast, 4 November 2026. <a href="https://josephnoelwalker.com/john-hempton/">https://josephnoelwalker.com/john-hempton/</a></p>
+<p>[35] Anika Wells. 2026. <em>Australia's Digital Duty of Care becomes law</em> (Media release, 25 November 2026, <a href="https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law">https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law</a>) and <em>Radio National Breakfast interview with Sally Sara</em> (Transcript, 25 November 2026, <a href="https://minister.infrastructure.gov.au/wells/transcript/radio-national-sally-sara">https://minister.infrastructure.gov.au/wells/transcript/radio-national-sally-sara</a>).</p>
+<p>[36] Productivity Commission. 2025. <em>Harnessing data and digital technology</em>. Inquiry Report, Australian Government, 19 December 2025 (<a href="https://www.pc.gov.au/inquiries-and-research/data-digital/">https://www.pc.gov.au/inquiries-and-research/data-digital/</a>); see also Joseph Walker, <em>How Can Australia Get a Piece of the AI Action? — Danielle Wood</em>, The Joe Walker Podcast, 4 June 2026 (<a href="https://josephnoelwalker.com/danielle-wood/">https://josephnoelwalker.com/danielle-wood/</a>).</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+      
+    </article>
+  </div>
+
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+        
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../../../10/26/the-case-for-open-weights-models/" class="md-footer__link md-footer__link--prev" aria-label="Previous: The case for open-weights models">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                The case for open-weights models
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../how-to-read-the-fight-over-ai-data-centres/" class="md-footer__link md-footer__link--next" aria-label="Next: How to read the fight over AI data centres">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                How to read the fight over AI data centres
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2023-2025 Ashvin Parameswaran
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/sarantium/ashvin" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://www.linkedin.com/in/ashvinparameswaran" target="_blank" rel="noopener" title="www.linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="/assets/ashvin_parameswaran_curriculum_vitae_2023.pdf" target="_blank" rel="noopener" title="resume" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M96 0C60.7 0 32 28.7 32 64v384c0 35.3 28.7 64 64 64h80V400c0-35.3 28.7-64 64-64h176V170.5c0-17-6.7-33.3-18.7-45.3L290.7 18.7C278.7 6.7 262.5 0 245.5 0zm261.5 176H264c-13.3 0-24-10.7-24-24V58.5zM240 380c-11 0-20 9-20 20v128c0 11 9 20 20 20s20-9 20-20v-28h12c33.1 0 60-26.9 60-60s-26.9-60-60-60zm32 80h-12v-40h12c11 0 20 9 20 20s-9 20-20 20m96-80c-11 0-20 9-20 20v128c0 11 9 20 20 20h32c28.7 0 52-23.3 52-52v-64c0-28.7-23.3-52-52-52zm20 128v-88h12c6.6 0 12 5.4 12 12v64c0 6.6-5.4 12-12 12zm88-108v128c0 11 9 20 20 20s20-9 20-20v-44h28c11 0 20-9 20-20s-9-20-20-20h-28v-24h28c11 0 20-9 20-20s-9-20-20-20h-48c-11 0-20 9-20 20"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../..", "features": ["navigation.tracking", "navigation.indexes", "search.highlight", "search.share", "content.code.copy", "navigation.footer", "navigation.top"], "search": "../../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
