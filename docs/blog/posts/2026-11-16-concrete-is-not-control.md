@@ -34,9 +34,7 @@ At the market door, Parliament passed the *Online Safety Amendment (Digital Duty
 
 On physical facilities, March's voluntary *Expectations* [13] and the Prime Minister's July pledge of mandatory energy and water rules [2] led National Cabinet on 26 August to endorse national minimum standards for early 2027 [26]. In September, the Department of the Prime Minister and Cabinet's (PM&C) Office of AI consulted on capacity tiers aligned with the Australian Energy Market Commission's (AEMC) draft access standards (under 30 MW exempt, 30 to 100 MW baseline, above 100 MW or 150 MW portfolio full rules), renewable matching, water efficiency, and "no net costs", drawing 1,533 submissions dominated by energy (78%), water (77%), and copyright (64%) [15].
 
-Active policy now risks fusing the two. PM&C's consultation paper puts "requirements for large data centres" and "conditions for frontier AI training in Australia" inside one *Australian AI Standards* framework [15]. On 24 November, Parliament's Joint Select Committee on Artificial Intelligence (JSCAI) tabled 46 recommendations pairing market-entry frontier evaluation (Recommendations 3 to 5) with siting-linked early model access (Recommendation 7) and compute-reservation permitting conditions (Recommendation 28) [23]. Outside Parliament, Joseph Walker's *Compute in Australia* series argued for hosting 10 to 15 GW of training capacity (against roughly half a gigawatt drawn on average by all operating NEM data centres today) to turn land and renewables into sovereign leverage [4, 31–34].
-
-Build domestic cloud and low-latency inference capacity fast under strict local rules. Stop chasing export training clusters as a sovereign shortcut, approve them quickly only when they pay every local cost without subsidy or legal concession, and let them walk if they balk. Govern frontier models at the market door through narrow, internationally interoperable statute and the ability to switch suppliers.
+Active policy now fuses the two. PM&C's consultation paper puts "requirements for large data centres" and "conditions for frontier AI training in Australia" inside one *Australian AI Standards* framework [15]. On 24 November, Parliament's Joint Select Committee on Artificial Intelligence (JSCAI) tabled 46 recommendations pairing market-entry frontier evaluation (Recommendations 3 to 5) with siting-linked early model access (Recommendation 7) and compute-reservation permitting conditions (Recommendation 28) [23]. Outside Parliament, Joseph Walker's *Compute in Australia* series argued for hosting 10 to 15 GW of training capacity (against roughly half a gigawatt drawn on average by all operating NEM data centres today) to turn land and renewables into sovereign leverage [4, 31–34].
 
 ## 2. Concrete Is Not Control
 
@@ -155,9 +153,7 @@ Project-level power contracts, cooling designs, and foreign-ownership shares rem
 
 ## 7. Conclusion
 
-Build domestic cloud and low-latency inference capacity fast under strict local rules, because Australian users need it. Stop courting export training clusters as a sovereign prize, because they bring neither model control nor a mining boom. Their real payoff is narrower: construction wages, community returns, and privately funded energy and grid assets that outlast obsolete chips. Approve any facility that pays every local cost without subsidy, tax break, or legal concession; if an export cluster walks away, let it go.
-
-Govern frontier models at the market door. Narrow, internationally aligned security and evaluation duties, paired with the ability to switch suppliers, give Australia authority without trading away its grid, water, or law. Any laboratory that wants Australian customers is already within Parliament's reach [1, 14]. Concrete is not control.
+Narrow, internationally aligned security and evaluation duties, paired with the ability to switch suppliers, give Australia authority without trading away its grid, water, or law. Any laboratory that wants Australian customers is already within Parliament's reach [1, 14]. Concrete is not control.
 
 ---
 
